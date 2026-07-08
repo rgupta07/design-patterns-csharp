@@ -1,0 +1,37 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# .NET / Visual Studio
+*.user
+*.userosscache
+*.suo
+*.userprefs
+.vs/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+*.nupkg
+*.snupkg
+
+# Rider / VS Code (keep .vscode task/launch if desired; ignore by default)
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows reserved-name artifacts
+nul
+
+# Claude Code local settings
+.claude/settings.local.json
